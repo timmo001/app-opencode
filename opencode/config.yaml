@@ -114,7 +114,8 @@ options:
     - starship
     - usage
     - uv
-    - watchexec
+    # 2.9.0 was released without its binaries, so mise can't install it.
+    - watchexec@2.8
     - yq
     - zoxide
 schema:

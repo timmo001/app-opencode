@@ -51,7 +51,7 @@ jobs:
       contents: read
       packages: write
     # yamllint disable-line rule:line-length
-    uses: timmo001/workflows/.github/workflows/build-container-image.yml@2be6b43084f8272f7f4e63eb46b0378c1ddbb598 # 20261211.1
+    uses: timmo001/workflows/.github/workflows/build-container-image.yml@a510c560e40be4a2d03cccb602aabaf15dbd3fef # 20261211.2
     with:
       image: ghcr.io/timmo001/app-opencode
       version: ${{ needs.version.outputs.version }}
@@ -63,7 +63,7 @@ jobs:
     permissions:
       contents: read
     # yamllint disable-line rule:line-length
-    uses: timmo001/workflows/.github/workflows/home-assistant-app-changelog.yml@2be6b43084f8272f7f4e63eb46b0378c1ddbb598 # 20261211.1
+    uses: timmo001/workflows/.github/workflows/home-assistant-app-changelog.yml@a510c560e40be4a2d03cccb602aabaf15dbd3fef # 20261211.2
     with:
       changelog-path: opencode/CHANGELOG.md
     secrets:
@@ -75,7 +75,7 @@ jobs:
     name: Home Assistant apps repository
     needs: image
     # yamllint disable-line rule:line-length
-    uses: timmo001/workflows/.github/workflows/home-assistant-app-dispatch.yml@2be6b43084f8272f7f4e63eb46b0378c1ddbb598 # 20261211.1
+    uses: timmo001/workflows/.github/workflows/home-assistant-app-dispatch.yml@a510c560e40be4a2d03cccb602aabaf15dbd3fef # 20261211.2
     with:
       repository: timmo001/home-assistant-apps
     secrets:

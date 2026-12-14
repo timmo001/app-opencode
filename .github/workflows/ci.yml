@@ -42,7 +42,7 @@ jobs:
       contents: read
       packages: write
     # yamllint disable-line rule:line-length
-    uses: timmo001/workflows/.github/workflows/build-container-image.yml@a510c560e40be4a2d03cccb602aabaf15dbd3fef # 20261211.2
+    uses: timmo001/workflows/.github/workflows/build-container-image.yml@deb696ee7ba2edec222c4451b030865364c02376 # 20261213.0
     with:
       image: ghcr.io/timmo001/app-opencode
       home-assistant: true

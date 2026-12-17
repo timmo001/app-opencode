@@ -35,7 +35,7 @@ On the **Connect** tab:
 - **Open on this network** opens OpenCode at your Home Assistant host's address, on port 49374. It's shown while that port is mapped in the app's **Network** settings.
 - **Open with remote access** opens OpenCode through OpenTunnel. It's shown when the `remote_access` option is on and the tunnel is up.
 
-OpenCode's web app can't run inside the sidebar itself, so it always opens in its own tab. Home Assistant Link (formerly Home Assistant Cloud) reaches the sidebar page, terminals included, from anywhere, but not OpenCode's own port, so away from home use remote access for the web app.
+OpenCode's web app can't run inside the sidebar itself, so it always opens in its own tab. Home Assistant Link (formerly Home Assistant Cloud) reaches the sidebar page, terminals included, from anywhere, but not OpenCode's own port, so away from home use remote access for the web app. The web app needs a recent browser: Chrome or Edge 137, Firefox 153, Safari 27 or newer, which on an iPhone or iPad means iOS or iPadOS 27.
 
 ### Pairing another device
 

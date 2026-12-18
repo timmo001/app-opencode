@@ -10,7 +10,7 @@ export const port = 22;
 
 /**
  * The app's own environment, which SSH sessions don't get from Docker or the Supervisor. Passed on
- * so a shell or Herdr there has the same tools, home and Home Assistant access as the sidebar's.
+ * so a shell or herdr-core (`hc`) there has the same tools, home and Home Assistant access as the sidebar's.
  */
 const passedOn = [
   'HOME',
@@ -43,8 +43,8 @@ const sshdConfig = (dir: string, env: ReadonlyArray<string>) =>
 
 /**
  * Runs an SSH server while the `ssh_authorized_keys` option lists any keys, so you can reach the
- * app's shell from your own terminal, and add it to Herdr as a machine. Its host key is kept in
- * `/data`, so clients don't see it change between restarts.
+ * app's shell from your own terminal, and add it to Herdr as a machine with `hc machine add`. Its
+ * host key is kept in `/data`, so clients don't see it change between restarts.
  */
 export const layer = Layer.effectDiscard(
   Effect.gen(function* () {

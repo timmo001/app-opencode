@@ -45,7 +45,7 @@ configuration:
     description: >-
       Public keys allowed to sign in to the app over SSH as root, one per entry. The SSH server runs
       while this has a key, on the port you give SSH in the Network settings. Add the app to Herdr
-      as a machine this way.
+      as a machine this way, with hc machine add.
   system_packages:
     name: System packages
     description: >-

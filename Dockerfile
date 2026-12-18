@@ -74,6 +74,12 @@ RUN HOME=/root UV_PYTHON_INSTALL_DIR=/usr/local/share/uv/python \
     && HOME=/root mise reshim --system \
     && rm -rf /root/.cache /root/.local
 
+# herdr-core (hc), so the app can be a Herdr machine over SSH, with the terminals in it kept
+# running. mise has no backend for it, so its own installer puts the latest release here. A
+# client that finds it too old copies its own hc into /data/home/.local/bin, first on PATH.
+RUN curl -fsSL https://releases.herdr.dev/core/install.sh | HOME=/root HC_INSTALL_DIR=/usr/local/bin sh \
+    && /usr/local/bin/hc --version
+
 COPY --from=build /src/dist/opencode-app /usr/local/bin/opencode-app
 COPY --from=build /src/dist/plugin.js /usr/local/share/opencode-app/plugin.js
 COPY --from=build /src/dist/web /usr/local/share/opencode-app/web

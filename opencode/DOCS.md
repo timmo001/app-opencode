@@ -130,7 +130,7 @@ These come with the app and are always there, whatever the `tools` option says:
 - Node.js, Bun and [aube](https://github.com/aubepkg/aube), which installs npm tools
 - The GitHub CLI (`gh`), `jq`, ripgrep (`rg`) and Neovim (`nvim`), which Git and other tools open for editing
 - [Home Assistant Bridge](https://ha-bridge.timmo.dev) (`ha-bridge`), which the app runs while the `ha_bridge` option is on
-- [Herdr](https://herdr.dev), so you can add the app to Herdr as a machine
+- [herdr-core](https://herdr.dev) (`hc`), so you can add the app to Herdr as a machine
 - From Debian: `git`, `curl`, `ssh`, `less`, `unzip`, `xz` and bash completion
 
 ## The terminal
@@ -155,13 +155,13 @@ To use the app from a terminal on your own computer rather than the sidebar page
 
 You get the same shell as the sidebar's **Shell** tab, in `/data/home`, with the same tools and Home Assistant access. Run `opencode` there to open OpenCode's terminal app connected to the app's server. The manager app is reached the same way, on a port of its own.
 
-To keep the app in [Herdr](https://herdr.dev) alongside your own machine, add it from each computer you use:
+To keep the app in [Herdr](https://herdr.dev) alongside your own machine, add it with herdr-core (`hc`) from each computer you use:
 
 ```sh
-herdr machine add ssh://root@homeassistant.local:2222 --label "OpenCode app"
+hc machine add root@homeassistant.local:2222 --name ha-opencode
 ```
 
-Herdr comes with the app, so it doesn't need to install anything there. Its workspaces and the agents in them keep running when you disconnect, until the app restarts. The app's host key is kept in `/data`, so it stays the same across restarts and updates.
+Herdr can then open spaces on it, and `hc run --on ha-opencode` runs a program there. herdr-core comes with the app, so it doesn't need to install anything there. If the app's `hc` is ever too old for your computer's, `hc machine add` (or `hc machine update ha-opencode` later) copies yours into `/data/home/.local/bin`, which is kept and comes first on `PATH`. The terminals there and the agents in them keep running when you disconnect, until the app restarts. The app's host key is kept in `/data`, so it stays the same across restarts and updates.
 
 ## Updates
 

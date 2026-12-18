@@ -27,6 +27,11 @@
       "description": "Core's .python-version has no release dates to wait on.",
       "matchDatasources": ["custom.home-assistant-core-python"],
       "minimumReleaseAge": null
+    },
+    {
+      "description": "jactionlint 3.0.0 is the project renamed to arbitre, which mise can't verify under the jactionlint name. Hold on 2.x until the move to arbitre.",
+      "matchPackageNames": ["jactionlint", "jdx/jactionlint"],
+      "allowedVersions": "<3"
     }
   ]
 }

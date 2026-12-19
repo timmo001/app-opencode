@@ -8,7 +8,7 @@ uv = "0.14.0"
 # The hk pre-push hook and the linters it runs, matching CI.
 hk = "2.17.0"
 pkl = "0.33.2"
-"npm:markdownlint-cli2" = "0.24.2"
+"npm:markdownlint-cli2" = "0.25.0"
 jactionlint = "2.7.2"
 shellcheck = "0.12.0"
 

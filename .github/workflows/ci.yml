@@ -27,7 +27,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up mise
-        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+        uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
 
       - name: Check
         run: mise run check
@@ -42,7 +42,7 @@ jobs:
       contents: read
       packages: write
     # yamllint disable-line rule:line-length
-    uses: timmo001/workflows/.github/workflows/build-container-image.yml@ec83ce0c29daba5e0b7beac14cf27ec2f2b814ec # 20261215.0
+    uses: timmo001/workflows/.github/workflows/build-container-image.yml@637dc264365ccb89a21275deb5c95f12d08e4ccf # 20261223.1
     with:
       image: ghcr.io/timmo001/app-opencode
       home-assistant: true

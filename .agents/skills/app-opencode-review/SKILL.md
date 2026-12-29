@@ -7,7 +7,7 @@ compatibility: Requires git and Docker with BuildKit from the app-opencode repos
 
 # app-opencode review
 
-Work through these steps in order, skipping those that don't apply. Never merge, comment on or resolve review threads without the user's say so for that change.
+Work through these steps in order, skipping those that don't apply. Never comment on a pull request or its review threads without the user's say so for that change.
 
 ## 1. Find the changeset
 
@@ -52,4 +52,4 @@ Test inside Home Assistant only on an instance the user names, never their produ
 
 ## 6. Finish
 
-For a pull request, report CI state with `gh pr view <n> --json mergeable,mergeStateStatus,statusCheckRollup` and wait. Merge only when the user says so, with `gh pr merge <n> --squash --delete-branch`.
+For a pull request, check CI state with `gh pr view <n> --json mergeable,mergeStateStatus,statusCheckRollup`. CI must pass before a merge. Merges are squashed, with `gh pr merge <n> --squash --delete-branch`.

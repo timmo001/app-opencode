@@ -24,7 +24,7 @@ The app is image-only: `opencode/config.yaml` sets `image`, so the Supervisor pu
 
 The changelog job pushes to `main` with the `RELEASE_COMMIT_TOKEN` secret, since the ruleset blocks `GITHUB_TOKEN`. A missing or expired token only warns.
 
-Releasing is a public, irreversible publish. Commit, push and create the release only when the user asks for each step, and use their chosen version. After the first release, check the GHCR package is public, as the Supervisor pulls it without credentials.
+Pick the next version from the latest release: a breaking change or a feature raises the minor, a fix the patch. A breaking release, one that makes people change their setup, is agreed with the maintainer first. After the first release, check the GHCR package is public, as the Supervisor pulls it without credentials.
 
 ## Prereleases
 

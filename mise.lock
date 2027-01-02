@@ -318,7 +318,7 @@ url_api = "https://api.github.com/repos/apple/pkl/releases/assets/897409433"
 version = "1.38.0"
 backend = "pypi:yamllint"
 specifiers = ["1.38.0"]
-uv = { path = ".mise/locks/pypi-yamllint/1.38.0", digest = "sha256:d0c84c3be291799f5e4815bf073961d62f956242ca1622f6fff99f46963036c0" }
+uv = { path = ".mise/locks/pypi-yamllint/1.38.0", digest = "sha256:1e4c9fd372b6388a714ad77ed31ba4a4290274f2f906bd7352b458a5a1b9a52b" }
 
 [[tools.shellcheck]]
 version = "0.12.0"
